@@ -1,0 +1,19 @@
+student_id,subject,score
+ST001,Mathematics,85
+ST001,Programming,91
+ST001,Data Structures,78
+ST002,Biology,74
+ST002,Organic Chemistry,68
+ST003,Mathematics,64
+ST003,Programming,88
+ST003,Data Structures,92
+ST004,Mathematics,57
+ST004,Programming,73
+ST005,Biology,81
+ST005,Organic Chemistry,79
+ST006,Physics,90
+ST006,Mathematics,86
+ST007,Physics,77
+ST007,Mathematics,69
+ST008,Mathematics,45
+ST008,Statistics,52

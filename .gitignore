@@ -1,0 +1,12 @@
+# Python bytecode caches - generated automatically, never edited by hand
+__pycache__/
+*.py[cod]
+
+# Artefacts the storage layer creates while recovering from problems
+*.tmp
+*.corrupt
+
+# Note: school_management/data/*.json and school_management/app.log are
+# deliberately NOT ignored. The project brief asks for the working JSON
+# databases and the application log to be submitted as deliverables, so they
+# are committed on purpose.
