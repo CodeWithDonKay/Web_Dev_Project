@@ -1,0 +1,51 @@
+2026-11-20 13:41:53 | INFO     | school.__main__          | Application started (data folder: /home/user/Web_Dev_Project/school_management/data).
+2026-11-20 13:41:53 | INFO     | school.json_store        | Data file students.json not found - creating an empty one.
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (1 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST001 (Amina Yusuf, Computer Science, level 200).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (2 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST002 (Tobi Daniel, Biochemistry, level 300).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (3 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST003 (Ngozi Okonkwo-Bello, Computer Science, level 200).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (4 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST004 (Emeka Obi, Computer Science, level 300).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (5 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST005 (Fatima Bello, Biochemistry, level 200).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (6 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST006 (Chidi Nwosu, Physics, level 400).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (7 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST007 (Aisha Mohammed, Physics, level 400).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (8 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST008 (Segun Adeyemi, Mathematics, level 100).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (9 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST009 (Blessing Eze, Mathematics, level 100).
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (10 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Registered student ST010 (Yusuf Ibrahim, Physics, level 300).
+2026-11-20 13:41:53 | INFO     | school.csv_loader        | Read 26 data row(s) from 'data/sample_scores.csv'.
+2026-11-20 13:41:53 | INFO     | school.json_store        | Data file scores.json not found - creating an empty one.
+2026-11-20 13:41:53 | INFO     | school.json_store        | scores.json saved (26 score record(s) across 10 student(s)).
+2026-11-20 13:41:53 | INFO     | school.score_service     | CSV import finished for 'data/sample_scores.csv': 26 row(s) read, 26 imported, 0 rejected.
+2026-11-20 13:41:53 | INFO     | school.csv_loader        | Read 11 data row(s) from 'data/sample_scores_messy.csv'.
+2026-11-20 13:41:53 | WARNING  | school.score_service     | CSV row 3 rejected: student ST999 is not registered
+2026-11-20 13:41:53 | WARNING  | school.score_service     | CSV row 4 rejected: Score must be between 0 and 100 (you entered 250).
+2026-11-20 13:41:53 | WARNING  | school.score_service     | CSV row 5 rejected: Subject is required and cannot be blank.
+2026-11-20 13:41:53 | WARNING  | school.score_service     | CSV row 6 rejected: 'eighty' is not a number. Scores must be numeric.
+2026-11-20 13:41:53 | WARNING  | school.score_service     | CSV row 8 rejected: Score is required and cannot be blank.
+2026-11-20 13:41:53 | WARNING  | school.score_service     | CSV row 9 rejected as duplicate.
+2026-11-20 13:41:53 | WARNING  | school.score_service     | CSV row 11 rejected: Student ID is required and cannot be blank.
+2026-11-20 13:41:53 | WARNING  | school.score_service     | CSV row 12 rejected as duplicate.
+2026-11-20 13:41:53 | INFO     | school.json_store        | scores.json saved (29 score record(s) across 10 student(s)).
+2026-11-20 13:41:53 | INFO     | school.score_service     | CSV import finished for 'data/sample_scores_messy.csv': 11 row(s) read, 3 imported, 8 rejected.
+2026-11-20 13:41:53 | INFO     | school.json_store        | scores.json saved (30 score record(s) across 10 student(s)).
+2026-11-20 13:41:53 | INFO     | school.score_service     | Recorded score: ST005 (Fatima Bello) - Programming = 83.
+2026-11-20 13:41:53 | INFO     | school.json_store        | students.json saved (10 student record(s)).
+2026-11-20 13:41:53 | INFO     | school.student_service   | Updated student ST004 (name: 'Emeka Obi' -> 'Emeka Obi Junior', level: '300' -> '400').
+2026-11-20 13:41:53 | INFO     | school.__main__          | Application exited normally.
+2026-11-20 13:41:57 | INFO     | school.__main__          | Application started (data folder: /home/user/Web_Dev_Project/school_management/data).
+2026-11-20 13:41:57 | INFO     | school.analytics_service | Identified 3 at-risk student(s) (average<45.0 or failures>=2).
+2026-11-20 13:41:57 | INFO     | school.__main__          | Session ended: input stream closed.
+2026-11-20 13:42:03 | INFO     | school.__main__          | Application started (data folder: /home/user/Web_Dev_Project/school_management/data).
+2026-11-20 13:42:03 | INFO     | school.analytics_service | Computed standing for ST010 (Yusuf Ibrahim).
+2026-11-20 13:42:03 | INFO     | school.__main__          | Session ended: input stream closed.
+2026-11-20 13:42:03 | INFO     | school.__main__          | Application started (data folder: /home/user/Web_Dev_Project/school_management/data).
+2026-11-20 13:42:03 | INFO     | school.analytics_service | Computed whole-school grade distribution over 30 score(s).
+2026-11-20 13:42:03 | INFO     | school.__main__          | Session ended: input stream closed.

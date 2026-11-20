@@ -1,0 +1,62 @@
+{
+  "ST001": {
+    "student_id": "ST001",
+    "name": "Amina Yusuf",
+    "department": "Computer Science",
+    "level": "200"
+  },
+  "ST002": {
+    "student_id": "ST002",
+    "name": "Tobi Daniel",
+    "department": "Biochemistry",
+    "level": "300"
+  },
+  "ST003": {
+    "student_id": "ST003",
+    "name": "Ngozi Okonkwo-Bello",
+    "department": "Computer Science",
+    "level": "200"
+  },
+  "ST004": {
+    "student_id": "ST004",
+    "name": "Emeka Obi Junior",
+    "department": "Computer Science",
+    "level": "400"
+  },
+  "ST005": {
+    "student_id": "ST005",
+    "name": "Fatima Bello",
+    "department": "Biochemistry",
+    "level": "200"
+  },
+  "ST006": {
+    "student_id": "ST006",
+    "name": "Chidi Nwosu",
+    "department": "Physics",
+    "level": "400"
+  },
+  "ST007": {
+    "student_id": "ST007",
+    "name": "Aisha Mohammed",
+    "department": "Physics",
+    "level": "400"
+  },
+  "ST008": {
+    "student_id": "ST008",
+    "name": "Segun Adeyemi",
+    "department": "Mathematics",
+    "level": "100"
+  },
+  "ST009": {
+    "student_id": "ST009",
+    "name": "Blessing Eze",
+    "department": "Mathematics",
+    "level": "100"
+  },
+  "ST010": {
+    "student_id": "ST010",
+    "name": "Yusuf Ibrahim",
+    "department": "Physics",
+    "level": "300"
+  }
+}

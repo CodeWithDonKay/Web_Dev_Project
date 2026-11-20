@@ -1,0 +1,142 @@
+{
+  "ST001": [
+    {
+      "subject": "Mathematics",
+      "score": 85
+    },
+    {
+      "subject": "Programming",
+      "score": 91
+    },
+    {
+      "subject": "Data Structures",
+      "score": 78
+    }
+  ],
+  "ST002": [
+    {
+      "subject": "Biology",
+      "score": 74
+    },
+    {
+      "subject": "Organic Chemistry",
+      "score": 68
+    },
+    {
+      "subject": "Statistics",
+      "score": 88
+    }
+  ],
+  "ST003": [
+    {
+      "subject": "Mathematics",
+      "score": 64
+    },
+    {
+      "subject": "Programming",
+      "score": 88
+    },
+    {
+      "subject": "Data Structures",
+      "score": 92
+    }
+  ],
+  "ST004": [
+    {
+      "subject": "Mathematics",
+      "score": 57
+    },
+    {
+      "subject": "Programming",
+      "score": 73
+    }
+  ],
+  "ST005": [
+    {
+      "subject": "Biology",
+      "score": 81
+    },
+    {
+      "subject": "Organic Chemistry",
+      "score": 79
+    },
+    {
+      "subject": "Programming",
+      "score": 83
+    }
+  ],
+  "ST006": [
+    {
+      "subject": "Physics",
+      "score": 90
+    },
+    {
+      "subject": "Mathematics",
+      "score": 86
+    },
+    {
+      "subject": "Statistics",
+      "score": 71
+    }
+  ],
+  "ST007": [
+    {
+      "subject": "Physics",
+      "score": 77
+    },
+    {
+      "subject": "Mathematics",
+      "score": 69
+    }
+  ],
+  "ST008": [
+    {
+      "subject": "Mathematics",
+      "score": 45
+    },
+    {
+      "subject": "Statistics",
+      "score": 52
+    },
+    {
+      "subject": "Physics",
+      "score": 28
+    },
+    {
+      "subject": "Programming",
+      "score": 35
+    },
+    {
+      "subject": "Physics",
+      "score": 63
+    }
+  ],
+  "ST009": [
+    {
+      "subject": "Mathematics",
+      "score": 38
+    },
+    {
+      "subject": "Statistics",
+      "score": 41
+    },
+    {
+      "subject": "Programming",
+      "score": 55
+    }
+  ],
+  "ST010": [
+    {
+      "subject": "Physics",
+      "score": 72
+    },
+    {
+      "subject": "Mathematics",
+      "score": 30
+    },
+    {
+      "subject": "Statistics",
+      "score": 35
+    }
+  ]
+}
